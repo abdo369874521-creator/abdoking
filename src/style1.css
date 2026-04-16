@@ -1,0 +1,115 @@
+.intro1,
+.intro2,
+.intro3 {
+  color: white;
+  font-size: 20px;
+  margin: 50px;
+  margin-top: 100px;
+}
+.intro2 a,
+.intro3 a {
+  text-decoration: none;
+  color: white;
+}
+#intro4 {
+  background-color: white;
+  text-align: center;
+  margin-top: 50px;
+  padding-bottom: 500px;
+  padding-top: 50px;
+  border-radius: 50%;
+  font-size: 20px;
+  box-shadow: 0 0 70px rgb(255, 255, 255);
+}
+#intro4 {
+  position: relative;
+  animation: slideIn 3s ease forwards;
+}
+@keyframes slideIn {
+  from {
+    left: -200px;
+    opacity: 0;
+  }
+  to {
+    left: 0;
+    opacity: 1;
+  }
+}
+.camps {
+  margin-top: 100px;
+}
+.c1 {
+  margin-top: 50px;
+}
+.d1,
+.d2,
+.d3,
+.d4 {
+  margin: 200px;
+  border-radius: 50%;
+  padding: 1px;
+}
+.d1 img {
+  box-shadow: 0 0 100px rgb(25, 164, 207);
+}
+.d2 img {
+  box-shadow: 0 0 100px rgb(0, 0, 0);
+}
+.d3 img {
+  box-shadow: 0 0 70px rgb(231, 141, 23);
+}
+.d4 img {
+  box-shadow: 0 0 100px rgb(243, 78, 17);
+}
+.d1:hover,
+.d2:hover,
+.d3:hover,
+.d4:hover {
+  background-color: blueviolet;
+}
+.d1 img,
+.d2 img,
+.d3 img,
+.d4 img {
+  border-radius: 50%;
+  transform: scaleX(1.1);
+  transition: 0.3s;
+}
+#intro5 {
+  color: white;
+  font-size: 20px;
+  margin: 50px;
+  margin-top: 150px;
+}
+.d5,
+.d6,
+.d7,
+.d8 {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 40px;
+  padding: auto;
+}
+details {
+  transition: all 0.5s ease;
+  transform: translateX(0);
+}
+datalist p {
+  margin-top: 10px;
+}
+.d5 img,
+.d6 img,
+.d7 img,
+.d8 img {
+  border-radius: 20px;
+}
+.d5:hover,
+.d6:hover,
+.d7:hover,
+.d8:hover {
+  background-color: white;
+  color: black;
+  border-radius: 20px;
+  transform: scale(0.9);
+}
